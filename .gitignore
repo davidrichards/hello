@@ -1,0 +1,5 @@
+var/cache/*
+var/secrets/*
+var/state/*
+var/work/*
+!var/.gitkeep
